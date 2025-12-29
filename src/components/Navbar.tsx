@@ -48,7 +48,7 @@ export const Navbar = () => {
                             </ul>
                         )}
                     </div>
-                    <a className="btn btn-ghost text-xl font-bold text-sage">Dr. D. Dardzinski</a>
+                    <a className="btn btn-ghost text-xl font-bold text-sage">Derek Dardzinski</a>
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1 gap-2">
